@@ -1,2 +1,2 @@
-I am trying the devops cycle first time and i do not know nothing about python.
-COmmiting auto build
+Creating a full automated piepline for my python file using 
+jenkins docker and kubernetes. Building and downloading these softwares from scratch then implementing the DevOps cycle. 
